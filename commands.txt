@@ -1,0 +1,3 @@
+kubectl taint nodes desktop-worker2 app=gpu:NoSchedule
+kubectl get nodes -o custom-columns=NAME:.metadata.name,TAINTS:.spec.taints
+kubectl label nodes desktop-worker2 app=gpu
